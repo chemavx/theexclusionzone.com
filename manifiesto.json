@@ -1265,6 +1265,12 @@
   "sha256": "c4854393d6f668ee3737a3be9a1f45ea3e763d254926164010203eab6511e680",
   "tipo": "image/webp"
  },
+ "/content/images/size/w1200/2026/10/en-pentagon-first-162-uap-files-may-2026-infografia.webp": {
+  "code": 200,
+  "fichero": "content/images/size/w1200/2026/10/en-pentagon-first-162-uap-files-may-2026-infografia.webp",
+  "sha256": "f1403009f0065b2f7338e1aaecf3880a8bf14306190d4e7bc0408c6556832535",
+  "tipo": "image/webp"
+ },
  "/content/images/size/w1200/2026/10/en-pursue-files-nuclear-sites-declassified-infografia.webp": {
   "code": 200,
   "fichero": "content/images/size/w1200/2026/10/en-pursue-files-nuclear-sites-declassified-infografia.webp",
@@ -2766,7 +2772,7 @@
  "/pentagon-first-162-uap-files-may-2026/": {
   "code": 200,
   "fichero": "pentagon-first-162-uap-files-may-2026/index.html",
-  "sha256": "c3542ba08bf916bbc3c12ab64f6793b05f9913891646ea201641f3db609d4bdd",
+  "sha256": "5da4b1fc5dc111c6f78959e0d28293ae2e37bd88f796a38cadc44cd096350522",
   "tipo": "text/html"
  },
  "/pentagon-second-uap-declassification-may-2026-apollo-12-sandia/": {
