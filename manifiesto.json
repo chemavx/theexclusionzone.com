@@ -290,7 +290,7 @@
  "/chiles-military-declassified-uap-files-cefaas-groundbreaking-investigation-of-unexplained-aerial-phenomena/": {
   "code": 200,
   "fichero": "chiles-military-declassified-uap-files-cefaas-groundbreaking-investigation-of-unexplained-aerial-phenomena/index.html",
-  "sha256": "572913c8937e1159cf325c4ac3c2fc81da08d12ddf84cbd48854b10657935db9",
+  "sha256": "4c6f3ad3592654b81f02ac9e93ccec95730001ce1eed183a32678863ef68f610",
   "tipo": "text/html"
  },
  "/chiles-whitted-1948-eastern-airlines-ufo-encounter/": {
@@ -2896,19 +2896,19 @@
  "/sitemap-authors.xml": {
   "code": 200,
   "fichero": "sitemap-authors.xml",
-  "sha256": "a6a2d135f180260508fcaddc17134a87bdadf2f7fdbe51e393d4f3af329974fa",
+  "sha256": "5c2f1afb02645d4c8c4873719a9979a7c89d1d51bdc7edcab947c799a140b13b",
   "tipo": "text/xml"
  },
  "/sitemap-pages.xml": {
   "code": 200,
   "fichero": "sitemap-pages.xml",
-  "sha256": "0715d87dd8b0e07a113a039104e52439f5b13a1a32acedcdebd6d34eb28a852f",
+  "sha256": "0e516e5e767efbcfcaf7835d733bc57b10b54bd78b366805f09420ed25a75e1f",
   "tipo": "text/xml"
  },
  "/sitemap-posts.xml": {
   "code": 200,
   "fichero": "sitemap-posts.xml",
-  "sha256": "804ba6b6263bda24d098b5eb7644bdba75eec3cd4455ddc5a24f58fa7ee52247",
+  "sha256": "75207440208b8b02e610f2d16d6a066b19fd41cf109a3cb28129dfc044551637",
   "tipo": "text/xml"
  },
  "/sitemap-tags.xml": {
@@ -2920,7 +2920,7 @@
  "/sitemap.xml": {
   "code": 200,
   "fichero": "sitemap.xml",
-  "sha256": "da75088cb1d0b9543fb8e9ee3caa778d3446ea36a211955f060f4de147af6684",
+  "sha256": "b1321667b4c71a9e51ff62baa4c806539ca6b238b5f0e3f1bdd7235a1c8f5eb3",
   "tipo": "text/xml"
  },
  "/sitemap.xsl": {
