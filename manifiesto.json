@@ -1301,6 +1301,12 @@
   "sha256": "f8bfe686f6a20f6ab3780257601582720165e9d757f410ebaec29f0a04802ed9",
   "tipo": "image/webp"
  },
+ "/content/images/size/w1200/2026/10/en-roswell-single-source-corroboration-measured-infografia.webp": {
+  "code": 200,
+  "fichero": "content/images/size/w1200/2026/10/en-roswell-single-source-corroboration-measured-infografia.webp",
+  "sha256": "ec7f8291cc43f7444b8e7e7d8308b022fffd1328ffebd3d7448759b9241bba8b",
+  "tipo": "image/webp"
+ },
  "/content/images/size/w1200/2026/10/en-utah-ranch-2010-baass-dia-report-pursue-release-7-infografia.webp": {
   "code": 200,
   "fichero": "content/images/size/w1200/2026/10/en-utah-ranch-2010-baass-dia-report-pursue-release-7-infografia.webp",
@@ -2926,7 +2932,7 @@
  "/roswell-single-source-claims-count/": {
   "code": 200,
   "fichero": "roswell-single-source-claims-count/index.html",
-  "sha256": "33ff40ea750f8e80a6aa64ffef68faec1fc0a6c9990c92c014cd04758b598127",
+  "sha256": "19f3e42de7546b95acef537f9577b744389207f18bd10483d727bab7de3e52ea",
   "tipo": "text/html"
  },
  "/rss/": {
