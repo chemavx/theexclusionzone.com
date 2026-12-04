@@ -2724,7 +2724,7 @@
  "/kecksburg-1965-acorn-ufo-missing-nasa-files/": {
   "code": 200,
   "fichero": "kecksburg-1965-acorn-ufo-missing-nasa-files/index.html",
-  "sha256": "2f805fb6e14e6ec2e57b50a28f2ac25966e5e0b3eb4e857859b3b14e0760e4a4",
+  "sha256": "6d982ba310553b68f224661c0c24b73165aa824d87816854ef9fa183bb5390cd",
   "tipo": "text/html"
  },
  "/kenneth-arnold-1947-birth-of-flying-saucers/": {
@@ -2950,19 +2950,19 @@
  "/sitemap-authors.xml": {
   "code": 200,
   "fichero": "sitemap-authors.xml",
-  "sha256": "7a57c8990884dfd384ead9ecbd49ed8d09c92a6f30781c40d7b9017a102eda22",
+  "sha256": "0ca3e2c00aeb3706bdfd26fdd7967a0e33d7c4f3175621ac70cf15e7401e37b7",
   "tipo": "text/xml"
  },
  "/sitemap-pages.xml": {
   "code": 200,
   "fichero": "sitemap-pages.xml",
-  "sha256": "2144c6990e59648d782af5529cce1ac016087ff3cef7a9b2f9dba6b68681166a",
+  "sha256": "741cba4394c634b6c713803d4708efeda5cd2eb00fc37b3406def7ba50b8962a",
   "tipo": "text/xml"
  },
  "/sitemap-posts.xml": {
   "code": 200,
   "fichero": "sitemap-posts.xml",
-  "sha256": "ff8fadf4b388b4cf2b75a8e9192169fa99a6441a3aab9501d5babc80a7581fb7",
+  "sha256": "7b15e015d1592210b1b298af6d8d18329c2d74f1eed5624d1bba9332f04ad068",
   "tipo": "text/xml"
  },
  "/sitemap-tags.xml": {
@@ -2974,7 +2974,7 @@
  "/sitemap.xml": {
   "code": 200,
   "fichero": "sitemap.xml",
-  "sha256": "dceb4482fe8861208e10fead49bcac32a017dc471dbb94074c9a7386b7a461ed",
+  "sha256": "0cc3e29ff6c10ca7d36a1f434becffdd8d29629e7e55eff119631b70fc969165",
   "tipo": "text/xml"
  },
  "/sitemap.xsl": {
