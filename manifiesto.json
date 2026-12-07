@@ -1349,6 +1349,12 @@
   "sha256": "410eb7605018be45486e92419e01770505eedcab63af1fd50f44e9b212cc6d19",
   "tipo": "image/webp"
  },
+ "/content/images/size/w1200/2026/12/en-pursue-catalogue-silent-edits-infographic.webp": {
+  "code": 200,
+  "fichero": "content/images/size/w1200/2026/12/en-pursue-catalogue-silent-edits-infographic.webp",
+  "sha256": "a3e923c2a7be16ce21533934e7ef5930226f3686998181768191bd8b7c1f8523",
+  "tipo": "image/webp"
+ },
  "/content/images/size/w150/2026/05/avatar.jpg": {
   "code": 200,
   "fichero": "content/images/size/w150/2026/05/avatar.jpg",
@@ -2896,7 +2902,7 @@
  "/pursue-catalogue-2026-silent-edits/": {
   "code": 200,
   "fichero": "pursue-catalogue-2026-silent-edits/index.html",
-  "sha256": "6904901ee5f2a8cb3c6fa984dcae71d0178b0ec5bb96b25ca20e4d473c38190f",
+  "sha256": "25afcc635d805e767d3dc51dc65ef207f515382f626fbd3332abdc432f1ce430",
   "tipo": "text/html"
  },
  "/pursue-files-nuclear-sites-2026-declassified/": {
