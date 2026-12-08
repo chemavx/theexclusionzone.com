@@ -8,13 +8,13 @@
  "/2024-incursions-us-european-bases/": {
   "code": 200,
   "fichero": "2024-incursions-us-european-bases/index.html",
-  "sha256": "ada7fbe011297d40f9123b1ba774d57b4b844e13c1731de4f78675b936dcc5b0",
+  "sha256": "4ea11a9ab7145d68f1fde27e769c8cc50c45319572282a86f4d7f20fcd686e94",
   "tipo": "text/html"
  },
  "/222-declassified-ufo-files-reveal-hide-unanswered-2026/": {
   "code": 200,
   "fichero": "222-declassified-ufo-files-reveal-hide-unanswered-2026/index.html",
-  "sha256": "cb54ffbcb1232bec50cc5225e0700d3a895d7b8da78aee1a8d1eae579b8a7c41",
+  "sha256": "c94974ad2199c9bbfaccb62cc3ddd347926d7294d400944d9df045f357349463",
   "tipo": "text/html"
  },
  "/71a89fb8cf46217a239d3a6f0fe3f14f.txt": {
@@ -50,7 +50,7 @@
  "/americas-secret-psychic-spy-program-declassified-documents-reveal-project-stargates-extraordinary-history/": {
   "code": 200,
   "fichero": "americas-secret-psychic-spy-program-declassified-documents-reveal-project-stargates-extraordinary-history/index.html",
-  "sha256": "158b8b2470c3077ba6d5994526fcfacb589839da8a5fdb8127bd6665e439503b",
+  "sha256": "51189f8239c0f1c2ccddc048468c7f5f46915f8284a1fa32b1e936a48af2a565",
   "tipo": "text/html"
  },
  "/area-51-2013-cia-declassification-what-it-said/": {
@@ -278,7 +278,7 @@
  "/canary-islands-1976-ufo-sighting/": {
   "code": 200,
   "fichero": "canary-islands-1976-ufo-sighting/index.html",
-  "sha256": "c3424a398dc41e3440842fb0743ef1323b3310b13538dc102b2646a4b22baa0f",
+  "sha256": "190d44fd01e84b8b9147630bd5b80ceb90c708ccbe3430919f3d6c4b9e575f4c",
   "tipo": "text/html"
  },
  "/cash-landrum-1980-ufo-federal-lawsuit/": {
@@ -290,7 +290,7 @@
  "/catalina-island-1949-1955-unresolved-uap-files/": {
   "code": 200,
   "fichero": "catalina-island-1949-1955-unresolved-uap-files/index.html",
-  "sha256": "26f41f5dfa08ddcaac27e59197b8fbd018f73786db057cb5be0585fe86256e46",
+  "sha256": "8d93c45eb5f7fe12518b7769caf7fd7d674a21219f628031a5cc13e19d0087ce",
   "tipo": "text/html"
  },
  "/chiles-military-declassified-uap-files-cefaas-groundbreaking-investigation-of-unexplained-aerial-phenomena/": {
@@ -339,6 +339,12 @@
   "code": 200,
   "fichero": "content/images/2026/05/frankie-lopez-qYkoz2lKKww-unsplash.webp",
   "sha256": "5505156db6ea62a4e452893b5ff4778b3a8e989c865b4b09c5284705cf95c5b7",
+  "tipo": "image/webp"
+ },
+ "/content/images/2026/05/heidi-kaden-L_U4jhwZ6hY-unsplash.webp": {
+  "code": 200,
+  "fichero": "content/images/2026/05/heidi-kaden-L_U4jhwZ6hY-unsplash.webp",
+  "sha256": "f47f499b3bbbd61c81929af779963eb9a5971360c427491a4bcb67bd9e490177",
   "tipo": "image/webp"
  },
  "/content/images/2026/05/mario-la-pergola-h2aorZ3AHVQ-unsplash.webp": {
@@ -1221,138 +1227,6 @@
   "code": 200,
   "fichero": "content/images/size/w1140/2026/12/en-pursue-catalogue-silent-edits-infographic.webp",
   "sha256": "36d2e69bc66c1d4f49ece34751e8019633aec5c0a732dd6bebaeb478bb99db44",
-  "tipo": "image/webp"
- },
- "/content/images/size/w1200/2026/05/heidi-kaden-L_U4jhwZ6hY-unsplash.webp": {
-  "code": 200,
-  "fichero": "content/images/size/w1200/2026/05/heidi-kaden-L_U4jhwZ6hY-unsplash.webp",
-  "sha256": "dc364cbd2738c1da0fe22b2fe0b1dc8634dfa3e23c2d42702f08c1a873168c1b",
-  "tipo": "image/webp"
- },
- "/content/images/size/w1200/2026/05/mario-la-pergola-h2aorZ3AHVQ-unsplash.webp": {
-  "code": 200,
-  "fichero": "content/images/size/w1200/2026/05/mario-la-pergola-h2aorZ3AHVQ-unsplash.webp",
-  "sha256": "e1bc0e8c160eeb2f7d63042e5953e99023411039fb8ff21e6c5bd2073f91578d",
-  "tipo": "image/webp"
- },
- "/content/images/size/w1200/2026/06/gabor-szuts-3zPbi_qfGp0-unsplash.webp": {
-  "code": 200,
-  "fichero": "content/images/size/w1200/2026/06/gabor-szuts-3zPbi_qfGp0-unsplash.webp",
-  "sha256": "7c5926a46d4167bc7b6e544e4166a96a464507971e06db46faf54731f65cbaac",
-  "tipo": "image/webp"
- },
- "/content/images/size/w1200/2026/06/rebecca-johnsen-7pMLAXSbDZM-unsplash.webp": {
-  "code": 200,
-  "fichero": "content/images/size/w1200/2026/06/rebecca-johnsen-7pMLAXSbDZM-unsplash.webp",
-  "sha256": "25419f0153ed5c56143a5e78c85d2e98abdb060a24b8a6de4ffeffaf131275a6",
-  "tipo": "image/webp"
- },
- "/content/images/size/w1200/2026/06/tommy-shen-uidhzU0hi7A-unsplash.webp": {
-  "code": 200,
-  "fichero": "content/images/size/w1200/2026/06/tommy-shen-uidhzU0hi7A-unsplash.webp",
-  "sha256": "5ea38605d64b1cf2a94c5056a7a6efecd7897b8bbe0d4688a39ee2d71d3a4108",
-  "tipo": "image/webp"
- },
- "/content/images/size/w1200/2026/06/tyler-mower-qOKjhv_p-oE-unsplash.webp": {
-  "code": 200,
-  "fichero": "content/images/size/w1200/2026/06/tyler-mower-qOKjhv_p-oE-unsplash.webp",
-  "sha256": "14d49d9dfce21215b1c58745eeb02d5a1627481323ca129574179f0775fdf7cf",
-  "tipo": "image/webp"
- },
- "/content/images/size/w1200/2026/10/222-declassified-ufo-files-reveal-hide-unanswered-2026.webp": {
-  "code": 200,
-  "fichero": "content/images/size/w1200/2026/10/222-declassified-ufo-files-reveal-hide-unanswered-2026.webp",
-  "sha256": "2f6ae27ff9dfa84b59407465275089c30a8f7b216077983a4b70eabce745f095",
-  "tipo": "image/webp"
- },
- "/content/images/size/w1200/2026/10/americas-secret-psychic-spy-program-declassified-documents-reveal-.webp": {
-  "code": 200,
-  "fichero": "content/images/size/w1200/2026/10/americas-secret-psychic-spy-program-declassified-documents-reveal-.webp",
-  "sha256": "a51456248ae162d6358ced9cd0257ddc5ef00c93a32b57de39c6928a0dfa2bbf",
-  "tipo": "image/webp"
- },
- "/content/images/size/w1200/2026/10/en-2024-incursions-us-european-bases-infografia.webp": {
-  "code": 200,
-  "fichero": "content/images/size/w1200/2026/10/en-2024-incursions-us-european-bases-infografia.webp",
-  "sha256": "12d0260b2cfac4cfadd592a7dbc74cdb698829a28cf45d56ece375fbe1ae5509",
-  "tipo": "image/webp"
- },
- "/content/images/size/w1200/2026/10/en-catalina-island-1949-1955-four-unresolved-files-and-what-the-infografia-1.webp": {
-  "code": 200,
-  "fichero": "content/images/size/w1200/2026/10/en-catalina-island-1949-1955-four-unresolved-files-and-what-the-infografia-1.webp",
-  "sha256": "f1dbc888ce883dccb6b9544301c91ea9b9fb9ae1a505742291381215950e8a6b",
-  "tipo": "image/webp"
- },
- "/content/images/size/w1200/2026/10/en-fragments-1962-1964-the-word-they-deleted-from-nasas-public--infografia.webp": {
-  "code": 200,
-  "fichero": "content/images/size/w1200/2026/10/en-fragments-1962-1964-the-word-they-deleted-from-nasas-public--infografia.webp",
-  "sha256": "70ce5c660adcab06a71439a56dc339b30124acdbe2d5f440ea2dd04fadfe7396",
-  "tipo": "image/webp"
- },
- "/content/images/size/w1200/2026/10/en-june-2026-triangle-aaro-fbi-two-files-infografia-1.webp": {
-  "code": 200,
-  "fichero": "content/images/size/w1200/2026/10/en-june-2026-triangle-aaro-fbi-two-files-infografia-1.webp",
-  "sha256": "c4854393d6f668ee3737a3be9a1f45ea3e763d254926164010203eab6511e680",
-  "tipo": "image/webp"
- },
- "/content/images/size/w1200/2026/10/en-pentagon-first-162-uap-files-may-2026-infografia.webp": {
-  "code": 200,
-  "fichero": "content/images/size/w1200/2026/10/en-pentagon-first-162-uap-files-may-2026-infografia.webp",
-  "sha256": "f1403009f0065b2f7338e1aaecf3880a8bf14306190d4e7bc0408c6556832535",
-  "tipo": "image/webp"
- },
- "/content/images/size/w1200/2026/10/en-pursue-files-nuclear-sites-declassified-infografia.webp": {
-  "code": 200,
-  "fichero": "content/images/size/w1200/2026/10/en-pursue-files-nuclear-sites-declassified-infografia.webp",
-  "sha256": "16d11a2588d7590849171c438373a3612c050c917d5a1db1456ff22a4117f27e",
-  "tipo": "image/webp"
- },
- "/content/images/size/w1200/2026/10/en-roswell-78-years-unanswered-questions-infografia.webp": {
-  "code": 200,
-  "fichero": "content/images/size/w1200/2026/10/en-roswell-78-years-unanswered-questions-infografia.webp",
-  "sha256": "f8bfe686f6a20f6ab3780257601582720165e9d757f410ebaec29f0a04802ed9",
-  "tipo": "image/webp"
- },
- "/content/images/size/w1200/2026/10/en-roswell-single-source-corroboration-measured-infografia.webp": {
-  "code": 200,
-  "fichero": "content/images/size/w1200/2026/10/en-roswell-single-source-corroboration-measured-infografia.webp",
-  "sha256": "ec7f8291cc43f7444b8e7e7d8308b022fffd1328ffebd3d7448759b9241bba8b",
-  "tipo": "image/webp"
- },
- "/content/images/size/w1200/2026/10/en-utah-ranch-2010-baass-dia-report-pursue-release-7-infografia.webp": {
-  "code": 200,
-  "fichero": "content/images/size/w1200/2026/10/en-utah-ranch-2010-baass-dia-report-pursue-release-7-infografia.webp",
-  "sha256": "3f5e4279ed82a16cfcfc63e5622641971e1dab52f333a729ff88fbce81501563",
-  "tipo": "image/webp"
- },
- "/content/images/size/w1200/2026/10/manises-1979-spain-ufo-night-sighting-valencia.jpg": {
-  "code": 200,
-  "fichero": "content/images/size/w1200/2026/10/manises-1979-spain-ufo-night-sighting-valencia.jpg",
-  "sha256": "930a3a39e2b49df1e99377ce164acd483d2ec26bad2663b070093c05d39194de",
-  "tipo": "image/jpeg"
- },
- "/content/images/size/w1200/2026/10/pascagoula-1973-hidden-tape-hickson-parker-infographic.png": {
-  "code": 200,
-  "fichero": "content/images/size/w1200/2026/10/pascagoula-1973-hidden-tape-hickson-parker-infographic.png",
-  "sha256": "0db4e41d7c5341be5a6c7d3cd386b7e9fa9cd98b34a2824aeab0a21fde6c9a9e",
-  "tipo": "image/png"
- },
- "/content/images/size/w1200/2026/10/pentagon-uap-second-release-may-2026.webp": {
-  "code": 200,
-  "fichero": "content/images/size/w1200/2026/10/pentagon-uap-second-release-may-2026.webp",
-  "sha256": "5812e260e785b8502688401e4c07f2ccb7cfb76e82e1cdaed99570fa66b7c816",
-  "tipo": "image/webp"
- },
- "/content/images/size/w1200/2026/10/uss-nimitz-tic-tac-uap-flir1-2004-infographic.webp": {
-  "code": 200,
-  "fichero": "content/images/size/w1200/2026/10/uss-nimitz-tic-tac-uap-flir1-2004-infographic.webp",
-  "sha256": "410eb7605018be45486e92419e01770505eedcab63af1fd50f44e9b212cc6d19",
-  "tipo": "image/webp"
- },
- "/content/images/size/w1200/2026/12/en-pursue-catalogue-silent-edits-infographic.webp": {
-  "code": 200,
-  "fichero": "content/images/size/w1200/2026/12/en-pursue-catalogue-silent-edits-infographic.webp",
-  "sha256": "a3e923c2a7be16ce21533934e7ef5930226f3686998181768191bd8b7c1f8523",
   "tipo": "image/webp"
  },
  "/content/images/size/w150/2026/05/avatar.jpg": {
@@ -2730,7 +2604,7 @@
  "/grusch-capitol-june-9-2026-uap-disclosure/": {
   "code": 200,
   "fichero": "grusch-capitol-june-9-2026-uap-disclosure/index.html",
-  "sha256": "e76a1592b0db139e5dfa5644cb90654748b2368cd4c492cca5e910e27f783ac2",
+  "sha256": "ec88c3b1d1c7384edc7d9c167519e9a0acf474e5e953cc16f37afb11b5d5105f",
   "tipo": "text/html"
  },
  "/hundreds-watched-in-broad-daylight-the-westall-ufo-mystery-that-australia-still-cant-explain/": {
@@ -2742,7 +2616,7 @@
  "/immaculate-constellation-secret-uap-program-congress/": {
   "code": 200,
   "fichero": "immaculate-constellation-secret-uap-program-congress/index.html",
-  "sha256": "d9790845410f98390cdc7cf1202cb542d5b64f9e75c8c169742fc6ac80904a76",
+  "sha256": "6b219cadd0b6cd91d269abbb58fe3830f037482c1691bdf0a9ac0dea82a7682e",
   "tipo": "text/html"
  },
  "/jal-1628-alaska-1986-ufo-radar-encounter/": {
@@ -2754,7 +2628,7 @@
  "/june-2026-triangle-aaro-fbi-two-files/": {
   "code": 200,
   "fichero": "june-2026-triangle-aaro-fbi-two-files/index.html",
-  "sha256": "4773736dca8fe03298760e34ae0db7325f991a951d0ae17b5f8a932ee9e4c339",
+  "sha256": "a37f7801ffd95ba861970bbdcfe373f14273e3a9dfcf488ecced7244031215d3",
   "tipo": "text/html"
  },
  "/kecksburg-1965-acorn-ufo-missing-nasa-files/": {
@@ -2784,13 +2658,13 @@
  "/malmstrom-1967-ufo-nuclear-missiles-incident/": {
   "code": 200,
   "fichero": "malmstrom-1967-ufo-nuclear-missiles-incident/index.html",
-  "sha256": "d0e2c76c63a847b2033493399c9061fbf41a316e5b9348837f3ce2dc910fab01",
+  "sha256": "619b23cf6e9761e3ec0be0a866144f36a4f499332dfc2d93bfe47ccccb320f53",
   "tipo": "text/html"
  },
  "/manises-1979-spain-ufo-incident/": {
   "code": 200,
   "fichero": "manises-1979-spain-ufo-incident/index.html",
-  "sha256": "7e7b01bff854e3470f112c7e5f2641c2b9ba6f6b73e0366fec21394d2842caeb",
+  "sha256": "b091c4d019e4caf0d3c78a5902da6eb6297854683f999fe4b3d2654f650c8829",
   "tipo": "text/html"
  },
  "/missing-scientists-theory-youtube-white-house-2026/": {
@@ -2802,7 +2676,7 @@
  "/nasa-space-vehicle-fragments-1963-deleted-word/": {
   "code": 200,
   "fichero": "nasa-space-vehicle-fragments-1963-deleted-word/index.html",
-  "sha256": "4ee8512e8c1391f867395990517e2f30bb3cf7f6b5823cf6e72cfe289b1b10e6",
+  "sha256": "8a0694311a753465bc9199be96f8712f824debdea50bbe0a820f59664b53ecbe",
   "tipo": "text/html"
  },
  "/page/2/": {
@@ -2850,13 +2724,13 @@
  "/pascagoula-1973-hidden-tape-hickson-parker/": {
   "code": 200,
   "fichero": "pascagoula-1973-hidden-tape-hickson-parker/index.html",
-  "sha256": "a8a42af8fe4167b8d254e4fd4e978cff56ed5b6881501de4cfc6c9ef67b03811",
+  "sha256": "eab7f14dc9482a4484b8de40509c7e1c8e1201ee2c2d22b376b19262b5978966",
   "tipo": "text/html"
  },
  "/pentagon-first-162-uap-files-may-2026/": {
   "code": 200,
   "fichero": "pentagon-first-162-uap-files-may-2026/index.html",
-  "sha256": "d969dfe3a5f3c72d36290f783ca33147f6da636e81afb9f5cba9225a6aaa6f18",
+  "sha256": "3bd64a095669021601814376b72b30e8f32d84dd35a3e65399c23c4a2d449aa9",
   "tipo": "text/html"
  },
  "/pentagon-second-uap-declassification-may-2026-apollo-12-sandia/": {
@@ -2866,7 +2740,7 @@
  "/pentagon-uap-second-release-may-2026/": {
   "code": 200,
   "fichero": "pentagon-uap-second-release-may-2026/index.html",
-  "sha256": "9b2a7c3dd8e73e20e2a937295907a6e468ba00182e367d1690364b56e9c03b35",
+  "sha256": "86c70f5a63e2545e7220f7ceb623e50b4120127863fc656ec018369200e6ae2a",
   "tipo": "text/html"
  },
  "/phoenix-lights-1997/": {
@@ -2902,19 +2776,19 @@
  "/pursue-catalogue-2026-silent-edits/": {
   "code": 200,
   "fichero": "pursue-catalogue-2026-silent-edits/index.html",
-  "sha256": "25afcc635d805e767d3dc51dc65ef207f515382f626fbd3332abdc432f1ce430",
+  "sha256": "6904901ee5f2a8cb3c6fa984dcae71d0178b0ec5bb96b25ca20e4d473c38190f",
   "tipo": "text/html"
  },
  "/pursue-files-nuclear-sites-2026-declassified/": {
   "code": 200,
   "fichero": "pursue-files-nuclear-sites-2026-declassified/index.html",
-  "sha256": "ddcf782ba1b628031e567d5acc1bec8e6644879ed3bd64be635e402f6001007e",
+  "sha256": "0e6d5333fd843f864339630eeb8038b71fb876dc8334b5f04e759f6afea9d6c1",
   "tipo": "text/html"
  },
  "/pursue-release-3-cia-confession-apollo-uap-files-2026/": {
   "code": 200,
   "fichero": "pursue-release-3-cia-confession-apollo-uap-files-2026/index.html",
-  "sha256": "81a36a3e6ef717ae354c32a7030d259fcbe4c0de4bb116adee5904f4cb08c63c",
+  "sha256": "737359b2a4a0e2db318f344c36b7585d7e59d39f8923fda32cfacf476266d021",
   "tipo": "text/html"
  },
  "/pursue-release-4-pantex-los-alamos-apollo-17-uap-files/": {
@@ -2968,19 +2842,19 @@
  "/roswell-78-years-unanswered-questions/": {
   "code": 200,
   "fichero": "roswell-78-years-unanswered-questions/index.html",
-  "sha256": "c607ffebeb1ad1a8fcd3dfa8146c54f7cb4074bcd10b12ca39eb752dbd837acb",
+  "sha256": "beeb348544e3c0f4737bc04a8219143a520b4cdce341f7fab619298ac4faf57c",
   "tipo": "text/html"
  },
  "/roswell-single-source-claims-count/": {
   "code": 200,
   "fichero": "roswell-single-source-claims-count/index.html",
-  "sha256": "63d452d2de61b855b650c070dd07b61cbb35e41f2b4b4bb5920028cec91bb305",
+  "sha256": "0f81fa5b295d9d47d332c797c2bdd004fac6338c7d80d3757cf033f5f706b2e5",
   "tipo": "text/html"
  },
  "/rss/": {
   "code": 200,
   "fichero": "rss/index.html",
-  "sha256": "f3d93b672b50db6b1431428b55971ccd69f28534ceeb019701abf3b49baa83ff",
+  "sha256": "c4892fdac12737c5280255a2bfb1e3a518811f8a4eaf54d9b6d782260254864b",
   "tipo": "application/rss+xml"
  },
  "/shag-harbour-1967-canada-government-documented-ufo-crash/": {
@@ -2992,13 +2866,13 @@
  "/sitemap-authors.xml": {
   "code": 200,
   "fichero": "sitemap-authors.xml",
-  "sha256": "6b386cf5b5be8e4325ae032e0e2d6ad02622aae181de22aaadf269fa50efd9ba",
+  "sha256": "576757d6f8c853164a793d71750ee9b767d9310ba1507c237ac839896a526518",
   "tipo": "text/xml"
  },
  "/sitemap-pages.xml": {
   "code": 200,
   "fichero": "sitemap-pages.xml",
-  "sha256": "884a8fc167ba3c1aba5cff9a57e1cdd956deb6cef7076e84c672afb22d075cb2",
+  "sha256": "c6a21d28182646668d76cd0c444ab3b7db66c5a49a3dcba7fcf7c4bd52bd2f2a",
   "tipo": "text/xml"
  },
  "/sitemap-posts.xml": {
@@ -3016,7 +2890,7 @@
  "/sitemap.xml": {
   "code": 200,
   "fichero": "sitemap.xml",
-  "sha256": "f7d8de3e5665807d085e76839d1feb32af1f5d1514ce06e5de8dbd668500582a",
+  "sha256": "258e4fa6d12ef3a60501fb955e9ef2fe3381292ebb2f81e32f7635f51f4f995c",
   "tipo": "text/xml"
  },
  "/sitemap.xsl": {
@@ -3238,7 +3112,7 @@
  "/travis-walton-abduction-1975-evidence-witnesses/": {
   "code": 200,
   "fichero": "travis-walton-abduction-1975-evidence-witnesses/index.html",
-  "sha256": "45e1623931629142f875bc34dabb529b6834c548123b473fcecd16bf46180df0",
+  "sha256": "9c453fed8245b4bd92df208830cafff9ce522de571687e3e656c90523248d00a",
   "tipo": "text/html"
  },
  "/uap-nuclear-bases-six-decades-incursions/": {
@@ -3256,7 +3130,7 @@
  "/uss-nimitz-2004-tic-tac-uap-encounter/": {
   "code": 200,
   "fichero": "uss-nimitz-2004-tic-tac-uap-encounter/index.html",
-  "sha256": "56ca976cb19537fadb8a4438ee7eb6030020e24932b96bda5c180ce11c843c62",
+  "sha256": "76c5559b1580768809958bdb89f96a168373660eb55734fc3d9c2096222745be",
   "tipo": "text/html"
  },
  "/uss-russell-2019-pyramid-uap-channel-islands/": {
@@ -3268,7 +3142,7 @@
  "/utah-ranch-2010-aawsap-baass-field-report/": {
   "code": 200,
   "fichero": "utah-ranch-2010-aawsap-baass-field-report/index.html",
-  "sha256": "a2497a7b583814db0b9bff8759c802557209824101fc684335393206d413d5a9",
+  "sha256": "5bf13a8b9d3feb84f090e3c7b00c131117d6e13eba7f3449df2cdd191df126f5",
   "tipo": "text/html"
  },
  "/vallecas-1992-police-report-never-says-paranormal/": {
