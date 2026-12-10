@@ -329,6 +329,12 @@
   "sha256": "f58e99e3382366087014674bfd3a675ab68ca1068db1e075e9e28a16c37de286",
   "tipo": "image/webp"
  },
+ "/content/images/2026/05/avatar.jpg": {
+  "code": 200,
+  "fichero": "content/images/2026/05/avatar.jpg",
+  "sha256": "deac06ffab4598c6834bf1f33ee3f4493cc47ed363b4933935ebb848c7141b33",
+  "tipo": "image/jpeg"
+ },
  "/content/images/2026/05/benjamin-davies-9b5dvrjb05g-unsplash.jpg": {
   "code": 200,
   "fichero": "content/images/2026/05/benjamin-davies-9b5dvrjb05g-unsplash.jpg",
