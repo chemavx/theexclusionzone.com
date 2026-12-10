@@ -1361,6 +1361,12 @@
   "sha256": "410eb7605018be45486e92419e01770505eedcab63af1fd50f44e9b212cc6d19",
   "tipo": "image/webp"
  },
+ "/content/images/size/w1200/2026/12/en-dyatlov-pass-1959-what-the-case-file-says-and-what-it-still--infografia-1.webp": {
+  "code": 200,
+  "fichero": "content/images/size/w1200/2026/12/en-dyatlov-pass-1959-what-the-case-file-says-and-what-it-still--infografia-1.webp",
+  "sha256": "c147fc0c2fb66cff8e11103f0228d89cef75762ed110a5d63045ad29742ec0df",
+  "tipo": "image/webp"
+ },
  "/content/images/size/w1200/2026/12/en-pursue-catalogue-silent-edits-infographic.webp": {
   "code": 200,
   "fichero": "content/images/size/w1200/2026/12/en-pursue-catalogue-silent-edits-infographic.webp",
@@ -2744,7 +2750,7 @@
  "/dyatlov-pass-1959-soviet-case-file-unexplained/": {
   "code": 200,
   "fichero": "dyatlov-pass-1959-soviet-case-file-unexplained/index.html",
-  "sha256": "ab3f0a19cdb1a667a4a4a3addbb54f3b962c25b5c6588e9a2e322ff56329807d",
+  "sha256": "bfd81ccb1db298f8efd2dd1113b3952a2ec938e1f17b0cc8104f4244299bcecb",
   "tipo": "text/html"
  },
  "/favicon.ico": {
@@ -3016,7 +3022,7 @@
  "/rss/": {
   "code": 200,
   "fichero": "rss/index.html",
-  "sha256": "aef12e0825e327c866a18de0ee80bff3b0fc1b57104642da3dd3cb668c947c04",
+  "sha256": "a0b275afc836bc47ad0c890f9461f34d79da5f57eaa1d7e648311c0244f82215",
   "tipo": "application/rss+xml"
  },
  "/shag-harbour-1967-canada-government-documented-ufo-crash/": {
@@ -3028,19 +3034,19 @@
  "/sitemap-authors.xml": {
   "code": 200,
   "fichero": "sitemap-authors.xml",
-  "sha256": "351ae5c697699a76e4eb0ef2824343ad67b1c2dfa4acab0688f4e252380037d2",
+  "sha256": "5bb98a5124a68ce49776d65752de07cf2f0be9ed88eecfb1ca23e0a2d08bb6ca",
   "tipo": "text/xml"
  },
  "/sitemap-pages.xml": {
   "code": 200,
   "fichero": "sitemap-pages.xml",
-  "sha256": "1f9430d2c4cac9f95c4e911f232b138eec34215b26477f20f1fd6b518d6dc7cb",
+  "sha256": "487b9700fc57f240c59f23a5f9983527aa3d584822a20974382bca93d9457556",
   "tipo": "text/xml"
  },
  "/sitemap-posts.xml": {
   "code": 200,
   "fichero": "sitemap-posts.xml",
-  "sha256": "b83ec686b7b501f13b11e17bc61d7b5044c5dc96c567e697a0c2d20bebbe86c0",
+  "sha256": "bde37582919951906421339b87b679a93f6d8fc6191bf12995622574f3887398",
   "tipo": "text/xml"
  },
  "/sitemap-tags.xml": {
@@ -3052,7 +3058,7 @@
  "/sitemap.xml": {
   "code": 200,
   "fichero": "sitemap.xml",
-  "sha256": "2675bde23e18fe83f1d5681bd31b94e5170e0a3c7969b2457a4db87439e4f56b",
+  "sha256": "7dfbff20b6491670c978a184d09900db40979f20674d9c0df8eab17b0d48cf52",
   "tipo": "text/xml"
  },
  "/sitemap.xsl": {
