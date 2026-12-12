@@ -44,7 +44,7 @@
  "/about/": {
   "code": 200,
   "fichero": "about/index.html",
-  "sha256": "394d54f7b95b1d50c1cd015365af232dcb4bb04cc5d21df370891e61eb8d6ca8",
+  "sha256": "d592686690f89816b2d840cea9fdb163c29aa6cdb81556a03f23c1a10675e1d2",
   "tipo": "text/html"
  },
  "/americas-secret-psychic-spy-program-declassified-documents-reveal-project-stargates-extraordinary-history/": {
@@ -3040,13 +3040,13 @@
  "/sitemap-authors.xml": {
   "code": 200,
   "fichero": "sitemap-authors.xml",
-  "sha256": "e7d42d9ed1cc0e300f183a08e5129ee80543c0738eacf723f9b20e32e14c2cf5",
+  "sha256": "098736fa25808a0ec9a3a81c398ee44db0d77c01783a8466cdada55fb28d9a4e",
   "tipo": "text/xml"
  },
  "/sitemap-pages.xml": {
   "code": 200,
   "fichero": "sitemap-pages.xml",
-  "sha256": "2aac82913cad4236926e278ff63538c3dbcc66687a45dc18757fff21ef8b4fe8",
+  "sha256": "cef2d3ecf2c6dd44ab2c07d9271a621082fd21e9b0a9e78478451f268e1974b5",
   "tipo": "text/xml"
  },
  "/sitemap-posts.xml": {
@@ -3064,7 +3064,7 @@
  "/sitemap.xml": {
   "code": 200,
   "fichero": "sitemap.xml",
-  "sha256": "418d244a1f69ba767de958815e3375231ed93d19dfc059a2b458fd7abe41bcef",
+  "sha256": "1bc8cc0e3ba84b6026f948edc397051fcf75c8652644e0ca15574d239cacee88",
   "tipo": "text/xml"
  },
  "/sitemap.xsl": {
