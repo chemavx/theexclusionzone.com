@@ -3082,19 +3082,19 @@
  "/sitemap-authors.xml": {
   "code": 200,
   "fichero": "sitemap-authors.xml",
-  "sha256": "733932606a6cca01039e1ff2b078de6dbf3dff3b8ea5e0d67d5b67c4f4947762",
+  "sha256": "20047b90510b023f8046570534d03f002de43fd2c2c9a349150adecbee7fc70c",
   "tipo": "text/xml"
  },
  "/sitemap-pages.xml": {
   "code": 200,
   "fichero": "sitemap-pages.xml",
-  "sha256": "fff9c31122f309816ca3929b5b8e039ebc58f8e88e16fff749e96299b5655494",
+  "sha256": "9e00755458893fbde6d07b4d381e32ac6ea50b5f471f38d08a11d22e4920c42a",
   "tipo": "text/xml"
  },
  "/sitemap-posts.xml": {
   "code": 200,
   "fichero": "sitemap-posts.xml",
-  "sha256": "ed510557784335670ed62673fb9d0b1b7154566958586f6cce56c2dacd273ebb",
+  "sha256": "808ef5eb82c6d9d9105454e81cec6db26ec343707d050fb8ea4207cc8cd3913f",
   "tipo": "text/xml"
  },
  "/sitemap-tags.xml": {
@@ -3106,7 +3106,7 @@
  "/sitemap.xml": {
   "code": 200,
   "fichero": "sitemap.xml",
-  "sha256": "2110603ac5284e461d2e3274c6ed0ba73289341665a7877fd123467d167adf41",
+  "sha256": "a9ba19cf9331e90ecf457f1f893b099fbb026c4e63f022495cf7a385235213f6",
   "tipo": "text/xml"
  },
  "/sitemap.xsl": {
@@ -3364,7 +3364,7 @@
  "/uss-russell-2019-pyramid-uap-channel-islands/": {
   "code": 200,
   "fichero": "uss-russell-2019-pyramid-uap-channel-islands/index.html",
-  "sha256": "72469ea5c293f2f28af99cdad613f7e1dcb7dfaa90147de1fe727f908821aeb1",
+  "sha256": "ffcf4de5ed43c6fcba6513d5142fc487c01704200e6a967ec0aa3b711a7d8d37",
   "tipo": "text/html"
  },
  "/utah-ranch-2010-aawsap-baass-field-report/": {
