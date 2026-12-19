@@ -314,7 +314,7 @@
  "/complete-guide-uap-cases/": {
   "code": 200,
   "fichero": "complete-guide-uap-cases/index.html",
-  "sha256": "f5630bb84d86c79f62d02ea2d15c88dc1f7218d33ffb2a3c82b790f0ff66baf8",
+  "sha256": "fbcf8afdf39ff04d84b355be932d0f1582d52f170be2aac99bc0dfdcfe69e124",
   "tipo": "text/html"
  },
  "/content/images/2026/05/48ADCC73-958C-453E-8C3D-F735C62ED60B.webp": {
@@ -3130,13 +3130,13 @@
  "/sitemap-pages.xml": {
   "code": 200,
   "fichero": "sitemap-pages.xml",
-  "sha256": "6ec42867bbdb7314d16de4b915296bb8a48066fdf37131c30fc7b126de1cdbbe",
+  "sha256": "16d218f8d893531c08f8fd4bcc05bac4d99ed693fe186bd5516c9ebc172bf186",
   "tipo": "text/xml"
  },
  "/sitemap-posts.xml": {
   "code": 200,
   "fichero": "sitemap-posts.xml",
-  "sha256": "e9d2800eaef50780587827e895f8cba539fef14392fd07172ca8511119437829",
+  "sha256": "568132d0cf097812925e8ac8f250a9002755c38cbdd2f8cab0a1233baac476f1",
   "tipo": "text/xml"
  },
  "/sitemap-tags.xml": {
@@ -3148,7 +3148,7 @@
  "/sitemap.xml": {
   "code": 200,
   "fichero": "sitemap.xml",
-  "sha256": "905925aa4893f2809593c28a8a5f42f296ce63d74e4648b8f0f553fc7f3d3b24",
+  "sha256": "a6154d2a0a5370b1106e1e5dc1e29e7287fb0931cb462f075b2b0130ff1c39ba",
   "tipo": "text/xml"
  },
  "/sitemap.xsl": {
@@ -3160,7 +3160,7 @@
  "/socorro-1964-zamora-ufo-landing/": {
   "code": 200,
   "fichero": "socorro-1964-zamora-ufo-landing/index.html",
-  "sha256": "8a8be8b4735ca3b0747dddfcf93f784150f97ec76d682075d3d043252370e7d9",
+  "sha256": "e496c172064f31efe3d148a0efa64b311595aa86d2c913d267acfa6f3781dc6a",
   "tipo": "text/html"
  },
  "/spain-84-ufo-files-declassification/": {
